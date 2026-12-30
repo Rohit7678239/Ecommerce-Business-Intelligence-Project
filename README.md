@@ -50,3 +50,8 @@ This project uses synthetic sample data created for learning and portfolio demon
 
 ## Author
 Data Analytics Portfolio Project
+
+
+## Excel Dashboard Preview
+
+![Excel Dashboard](Excel_Dashboard.png)
